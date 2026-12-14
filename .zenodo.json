@@ -1,0 +1,14 @@
+{
+  "title": "Research Peptide Chemical Reference Dataset",
+  "upload_type": "dataset",
+  "description": "<p>Identifiers and structural data (sequence, CAS registry number, molecular formula, molecular weight and SMILES) for 21 research peptides and related compounds, compiled by Kodiak Peptides from published supplier data sheets and public chemical databases. SMILES were generated with RDKit and checked against published molecular formulas.</p><p>Full reference pages for each compound: <a href=\"https://kodiakpeptides.com/research/\">Kodiak Peptides Research Library</a>.</p><p>Chemical reference only. Contains no information on biological effects or use in humans.</p>",
+  "creators": [
+    {"name": "Kodiak Peptides"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["peptides", "chemical identifiers", "CAS registry numbers", "SMILES", "cheminformatics", "open data"],
+  "related_identifiers": [
+    {"identifier": "https://kodiakpeptides.com/research/", "relation": "isSupplementTo", "resource_type": "other"}
+  ],
+  "language": "eng"
+}
